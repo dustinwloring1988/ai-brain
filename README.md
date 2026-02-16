@@ -1,10 +1,13 @@
-# AI-Brain
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)
 ![Docker](https://img.shields.io/badge/Docker-Supported-2496ED)
 ![React](https://img.shields.io/badge/React-18-61DAFB)
+
+<img width="1112" height="587" alt="cover" src="https://github.com/user-attachments/assets/8195f8f1-b2a9-4ade-b8d8-e396eb3b2a20" />
+
+
+# AI-Brain
 
 A memory storage and management system for AI applications.
 
